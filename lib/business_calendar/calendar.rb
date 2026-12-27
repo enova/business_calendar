@@ -54,7 +54,7 @@ class BusinessCalendar::Calendar
   # @param [Date or Array] date_or_dates The day(s) to start from.
   # @param [Integer]       num           Number of days to retreat. If negative,
   #                                      this will call `add_business_days`.
-  # @return [Date] The business date to which adding <num> business dats
+  # @return [Date] The business date to which adding <num> business days
   #                would arrive at <date>.
   def subtract_business_days(date_or_dates, num=1)
     return add_business_days(date_or_dates, -num) if num < 0
